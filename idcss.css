@@ -1,0 +1,14 @@
+/* This styles only the element with ID 'heading' */
+#heading {
+    color: darkblue;
+    font-size: 30px;
+    text-align: center;
+}
+
+/* This styles only the element with ID 'special-text' */
+#special-text {
+    color: green;
+    font-weight: bold;
+    background-color: #e2ffe2;
+    padding: 10px;
+}
